@@ -1,0 +1,29 @@
+{
+  "employee": {
+    "firstName": "John",
+    "lastNamePrefix": "Andy",
+    "lastNameSuffix": "TA",
+    "dob": "11/29/1993",
+    "gender": "Male",
+    "countryOfBirth": "India",
+    "nationalId": "123456789",
+    "email": "john.andy@example.com",
+    "phone": "9876543210"
+  },
+  "employment": {
+    "legalEmployer": "Carmeuse Brazil Chemical",
+    "businessUnit": "Carmeuse North America",
+    "position": "General Services Assistant",
+    "assignmentStatus": "Active - Payroll Eligible",
+    "action": "Hire an Employee",
+    "actionReason": "New Position",
+    "workerType": "Regular Employee",
+    "whiteCollar": "White collar",
+    "hireDate": "Today"
+  },
+  "compensation": {
+    "salaryBasis": "BRA Monthly Salary",
+    "salaryAmount": "1200",
+    "currency": "BRL"
+  }
+}

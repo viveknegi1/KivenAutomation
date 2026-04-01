@@ -1,0 +1,20 @@
+{
+  "name": "kivenautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "test:hire": "npx playwright test tests/oracle-hcm-hire-employee.spec.ts --headed",
+    "test": "npx playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.1",
+    "dotenv": "^17.2.4",
+    "playwright": "^1.58.2"
+  }
+}
